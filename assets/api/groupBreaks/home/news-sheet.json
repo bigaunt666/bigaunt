@@ -1,5 +1,44 @@
 [
 	{
+		"Date": "BAS-056",
+		"Type": "灰熊隊",
+		"TypeEN": "news",
+		"Content": "2026-27 Topps Flagship Basketball Memphis Grizzlies Grit On Display 4/5",
+		"Image": "/bigaunt/assets/images/share/BAS-056-01.jpg",
+		"FileTitle": "Jazz",
+		"Highlight": true,
+		"HighlightSlogan": "",
+		"Tags": [
+			"灰熊團隊"
+		]
+	},
+	{
+		"Date": "BAS-056",
+		"Type": "灰熊隊",
+		"TypeEN": "news",
+		"Content": "2026-27 Topps Flagship Basketball Cameron Boozer Pink Retro SP",
+		"Image": "/bigaunt/assets/images/share/BAS-056-02.jpg",
+		"FileTitle": "Jazz",
+		"Highlight": true,
+		"HighlightSlogan": "",
+		"Tags": [
+			"Boozer"
+		]
+	},
+	{
+		"Date": "BAS-056",
+		"Type": "太陽隊",
+		"TypeEN": "news",
+		"Content": "2026-27 Topps Flagship Basketball Koa Peat auto 9/25",
+		"Image": "/bigaunt/assets/images/share/BAS-056-03.jpg",
+		"FileTitle": "Jazz",
+		"Highlight": true,
+		"HighlightSlogan": "",
+		"Tags": [
+			"Koa Peat"
+		]
+	},
+	{
 		"Date": "BAS-050",
 		"Type": "爵士隊",
 		"TypeEN": "news",
